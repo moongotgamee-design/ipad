@@ -1,19 +1,23 @@
 {
-  "schemaVersion": 1,
-  "id": "pullhit",
-  "version": "${version}",
-  "name": "Pull Hit",
-  "description": "Every melee hit you land pulls the target toward you instead of knocking it back.",
-  "authors": [],
-  "license": "MIT",
-  "environment": "*",
-  "entrypoints": {
-    "main": ["net.pullhit.PullHit"]
-  },
-  "depends": {
-    "fabricloader": ">=0.19.0",
-    "minecraft": ">=26.2",
-    "java": ">=25",
-    "fabric-api": "*"
-  }
+	"schemaVersion": 1,
+	"id": "servercon",
+	"version": "${version}",
+	"name": "Server Console",
+	"description": "A simple black console screen with info about the server you are on.",
+	"authors": [
+		"you"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.servercon.client.ServerConClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
 }
